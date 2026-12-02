@@ -25,7 +25,7 @@ jar {
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-data-ldap'
     implementation 'org.springframework.boot:spring-boot-starter-webflux'
-    implementation 'org.springframework:spring-web:5.3.9'
+    implementation 'org.springframework:spring-web:7.1.0'
     implementation 'org.springframework.boot:spring-boot-starter-actuator'
     implementation 'org.springframework.boot:spring-boot-starter-aop'
 
